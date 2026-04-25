@@ -4,12 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="format-detection" content="telephone=no">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#FAF7F2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>老鼠PRO — 现在你变成一只鼠</title>
-<!-- Open Graph for WeChat link preview — replace og:image with absolute URL before deploying -->
 <meta property="og:title" content="老鼠PRO — 现在你变成一只鼠">
-<meta property="og:description" content="12道题，测出你是哪种鼠格">
+<meta property="og:description" content="16道题，测出你是哪种鼠格">
 <meta property="og:image" content="https://REPLACE_WITH_YOUR_DOMAIN/laoshupro/preview.png">
 <meta property="og:type" content="website">
 <style>
@@ -18,8 +17,8 @@
 html,body{
   height:100%;
   font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
-  background:#f0f0f0;
-  color:#111;
+  background:#EDE5DA;
+  color:#2C1810;
   -webkit-font-smoothing:antialiased;
   -webkit-text-size-adjust:100%;
   touch-action:manipulation;
@@ -35,7 +34,7 @@ body{
   width:100%;
   max-width:480px;
   min-height:100vh;
-  background:#fff;
+  background:#FAF7F2;
   position:relative;
   overflow-x:hidden;
 }
@@ -53,7 +52,7 @@ body{
 /* ── LANG TOGGLE ───────────────────────────────────── */
 .lang-toggle{
   display:flex;align-items:center;
-  border:1.5px solid #ddd;border-radius:100px;
+  border:1.5px solid #D4C8B8;border-radius:100px;
   overflow:hidden;font-size:12px;font-weight:500;
   height:26px;cursor:pointer;user-select:none;
   flex-shrink:0;
@@ -61,10 +60,10 @@ body{
 .lang-toggle span{
   padding:0 10px;height:100%;
   display:flex;align-items:center;
-  color:#999;transition:all .15s;
+  color:#8A7A6A;transition:all .15s;
   -webkit-tap-highlight-color:transparent;
 }
-.lang-toggle span.on{background:#111;color:#fff;font-weight:600;}
+.lang-toggle span.on{background:#2C1810;color:#FAF7F2;font-weight:600;}
 
 /* ══════════════════════════════════════════════════════
    START SCREEN
@@ -72,7 +71,8 @@ body{
 #s-start{
   min-height:100vh;
   align-items:center;
-  padding-bottom:40px;
+  padding-bottom:48px;
+  background:#FAF7F2;
 }
 
 .start-topbar{
@@ -82,9 +82,9 @@ body{
 }
 
 .start-title{
-  margin-top:12px;
-  font-size:52px;font-weight:900;
-  letter-spacing:0.08em;color:#111;
+  margin-top:10px;
+  font-size:56px;font-weight:900;
+  letter-spacing:0.06em;color:#2C1810;
   text-align:center;line-height:1;
   padding:0 12px;
 }
@@ -92,14 +92,15 @@ body{
 .rodent-grid{
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:4px;
-  width:calc(100% - 32px);
-  margin:20px 0 4px;
+  gap:2px;
+  width:calc(100% - 24px);
+  margin:18px 0 6px;
 }
 .rodent-grid-item{
   aspect-ratio:1;
   display:flex;align-items:center;justify-content:center;
-  padding:4px;
+  padding:5px;
+  will-change:transform;
 }
 .rodent-grid-item img{
   width:100%;height:100%;
@@ -109,21 +110,21 @@ body{
 }
 
 .start-tagline{
-  font-size:22px;font-weight:700;color:#111;
+  font-size:20px;font-weight:700;color:#2C1810;
   text-align:center;padding:0 24px;
-  margin-top:8px;
+  margin-top:4px;
 }
 .start-subquote{
-  font-size:14px;color:#888;
-  text-align:center;padding:8px 32px 0;
+  font-size:13px;color:#8A7A6A;font-style:italic;
+  text-align:center;padding:6px 36px 0;
   line-height:1.6;
 }
 .start-cta{
   margin-top:28px;
-  background:#111;color:#fff;border:none;
+  background:#2C1810;color:#FAF7F2;border:none;
   border-radius:100px;
   font-size:17px;font-weight:600;
-  padding:15px 44px;
+  padding:15px 48px;
   cursor:pointer;display:flex;align-items:center;gap:8px;
   font-family:inherit;
   -webkit-tap-highlight-color:transparent;
@@ -132,7 +133,7 @@ body{
 .start-cta:active{opacity:.72;}
 .start-footer{
   margin-top:auto;padding-top:32px;
-  font-size:12px;color:#ccc;text-align:center;
+  font-size:12px;color:#B8A898;text-align:center;
 }
 
 /* ══════════════════════════════════════════════════════
@@ -143,31 +144,32 @@ body{
   height:100dvh;
   max-height:-webkit-fill-available;
   overflow:hidden;
+  background:#FAF7F2;
 }
 
 .q-header{
   display:flex;align-items:center;gap:8px;
   padding:14px 20px 0;
   flex-shrink:0;
-  background:#fff;
+  background:#FAF7F2;
 }
 .q-back{
   width:36px;height:36px;border-radius:50%;
-  background:#f2f2f2;border:none;
+  background:#EDE8E0;border:none;
   display:flex;align-items:center;justify-content:center;
   cursor:pointer;flex-shrink:0;
-  font-size:16px;color:#333;
+  font-size:16px;color:#2C1810;
   -webkit-tap-highlight-color:transparent;
 }
-.q-counter{flex:1;text-align:center;font-size:15px;color:#999;}
+.q-counter{flex:1;text-align:center;font-size:15px;color:#8A7A6A;}
 
 .q-progress{
   width:100%;height:3px;
-  background:#eee;flex-shrink:0;
+  background:#E8D8C8;flex-shrink:0;
   margin-top:12px;
 }
 .q-progress-fill{
-  height:100%;background:#111;
+  height:100%;background:#4A6741;
   border-radius:0 2px 2px 0;
   transition:width .35s ease;
 }
@@ -176,6 +178,7 @@ body{
   flex:1;min-height:0;overflow-y:auto;
   -webkit-overflow-scrolling:touch;
   padding:20px 20px 0;
+  background:#FAF7F2;
 }
 
 .q-mascot-row{
@@ -183,16 +186,16 @@ body{
   margin-bottom:20px;
 }
 .mascot-box{
-  width:50px;height:50px;
-  background:#f5f5f5;border-radius:12px;
+  width:52px;height:52px;
+  background:#EDE8E0;border-radius:14px;
   display:flex;align-items:center;justify-content:center;
   flex-shrink:0;overflow:hidden;
 }
 .mascot-box img{
-  width:40px;height:40px;
+  width:42px;height:42px;
   object-fit:contain;
   image-rendering:pixelated;
-  animation:bob 2.2s ease-in-out infinite;
+  animation:bob 2.4s ease-in-out infinite;
 }
 @keyframes bob{
   0%,100%{transform:translateY(0);}
@@ -200,57 +203,61 @@ body{
 }
 
 .q-hint{
-  flex:1;background:#f5f5f5;border-radius:8px;
+  flex:1;background:#EDE8E0;border-radius:10px;
   padding:10px 14px;
-  font-size:13px;color:#aaa;
-  min-height:50px;
+  font-size:13px;color:#8A7A6A;
+  min-height:52px;
   display:flex;align-items:center;
   line-height:1.45;
 }
 
 .q-text{
   font-size:19px;font-weight:700;
-  line-height:1.45;color:#111;
-  margin-bottom:24px;
+  line-height:1.5;color:#2C1810;
+  margin-bottom:22px;
 }
 
 .q-options{display:flex;flex-direction:column;gap:10px;padding-bottom:16px;}
 
 .q-opt{
   display:flex;align-items:flex-start;gap:12px;
-  border:1.5px solid #e5e5e5;border-radius:12px;
+  border:1.5px solid #E0D4C4;border-radius:16px;
   padding:14px 16px;
   cursor:pointer;
   -webkit-tap-highlight-color:transparent;
-  transition:border-color .15s, border-width .1s;
-  background:#fff;
+  transition:border-color .15s, box-shadow .15s, background .15s;
+  background:#FFFDF9;
   -webkit-user-select:none;user-select:none;
 }
-.q-opt.sel{border-color:#111;border-width:2px;}
+.q-opt.sel{
+  border-color:#4A6741;
+  box-shadow:inset 3px 0 0 #4A6741;
+  background:rgba(74,103,65,0.05);
+}
 
 .q-opt-letter{
   width:22px;height:22px;border-radius:50%;
   display:flex;align-items:center;justify-content:center;
   font-size:12px;font-weight:600;flex-shrink:0;
   margin-top:1px;
-  background:transparent;color:#ccc;
-  border:1.5px solid #e0e0e0;
+  background:transparent;color:#B0A090;
+  border:1.5px solid #D8C8B4;
   transition:all .15s;
 }
 .q-opt.sel .q-opt-letter{
-  background:#111;color:#fff;border-color:#111;
+  background:#4A6741;color:#fff;border-color:#4A6741;
 }
 .q-opt-text{
-  font-size:15px;line-height:1.55;color:#666;flex:1;
+  font-size:15px;line-height:1.55;color:#6A5A4A;flex:1;
   transition:color .15s;
 }
-.q-opt.sel .q-opt-text{color:#111;}
+.q-opt.sel .q-opt-text{color:#2C1810;}
 
 .q-footer{
-  flex-shrink:0;background:#fff;
+  flex-shrink:0;background:#FAF7F2;
   padding:12px 20px;
   padding-bottom:max(20px, calc(12px + env(safe-area-inset-bottom, 0px)));
-  border-top:1px solid #f2f2f2;
+  border-top:1px solid #E8D8C8;
 }
 .q-btn{
   width:100%;height:52px;border-radius:100px;border:none;
@@ -259,8 +266,8 @@ body{
   -webkit-tap-highlight-color:transparent;
   transition:background .2s, color .2s, opacity .15s;
 }
-.q-btn.off{background:#e5e5e5;color:#aaa;pointer-events:none;}
-.q-btn.on{background:#111;color:#fff;}
+.q-btn.off{background:#E8D8C8;color:#B0A090;pointer-events:none;}
+.q-btn.on{background:#4A6741;color:#fff;}
 .q-btn.on:active{opacity:.75;}
 
 /* ══════════════════════════════════════════════════════
@@ -270,69 +277,142 @@ body{
   min-height:100vh;
   overflow-y:auto;
   -webkit-overflow-scrolling:touch;
+  background:#FAF7F2;
 }
 
 .r-header{
   display:flex;align-items:center;gap:8px;
-  padding:16px 20px 0;flex-shrink:0;
+  padding:16px 20px 12px;flex-shrink:0;
+  background:#FAF7F2;
 }
-.r-hd-title{font-size:13px;color:#999;flex:1;}
-.r-hd-date{font-size:13px;color:#999;margin-right:10px;}
+.r-hd-title{font-size:13px;color:#8A7A6A;flex:1;}
+.r-hd-date{font-size:13px;color:#8A7A6A;margin-right:10px;}
+
+.r-torn-edge{
+  width:100%;height:32px;
+  flex-shrink:0;overflow:hidden;
+  display:block;
+}
+.r-torn-edge svg{
+  width:100%;height:32px;
+  display:block;
+}
 
 .r-body{
-  padding:24px 20px 40px;
+  background:#FFFDF9;
+  flex:1;
+  padding:4px 20px 48px;
   display:flex;flex-direction:column;align-items:center;
 }
 
 .r-animal-card{
-  width:144px;height:144px;
-  background:#f5f5f5;border-radius:24px;
+  width:148px;height:148px;
+  background:#F0EBE3;border-radius:28px;
   display:flex;align-items:center;justify-content:center;
   margin-bottom:16px;flex-shrink:0;
+  margin-top:8px;
 }
 .r-animal-card img{
-  width:116px;height:116px;
+  width:118px;height:118px;
   object-fit:contain;
   image-rendering:pixelated;
 }
 
-.r-label{font-size:13px;color:#999;text-align:center;margin-bottom:6px;}
+.r-label{font-size:12px;color:#8A7A6A;text-align:center;margin-bottom:5px;letter-spacing:0.04em;}
 .r-name{
-  font-size:28px;font-weight:800;
-  text-align:center;line-height:1.3;color:#111;
-  margin-bottom:6px;
+  font-size:30px;font-weight:800;
+  text-align:center;line-height:1.2;color:#2C1810;
+  margin-bottom:5px;
 }
-.r-tagline{font-size:13px;color:#999;text-align:center;margin-bottom:20px;}
+.r-tagline{font-size:13px;color:#8A7A6A;text-align:center;margin-bottom:20px;}
 
 .r-quote{
-  width:100%;background:#f5f5f5;border-radius:12px;
+  width:100%;background:#F0EBE3;border-radius:14px;
   padding:16px 18px;margin-bottom:20px;
 }
 .r-qmark{
   font-family:Georgia,"Times New Roman",serif;
-  font-size:44px;line-height:.55;color:#ccc;
+  font-size:44px;line-height:.55;color:#C8B4A0;
   display:block;margin-bottom:8px;
 }
-.r-qtext{font-size:15px;color:#444;line-height:1.65;}
+.r-qtext{font-size:15px;color:#4A3828;line-height:1.65;}
 
-.r-tags-lbl{width:100%;font-size:13px;color:#999;margin-bottom:10px;}
+.r-tags-lbl{width:100%;font-size:12px;color:#8A7A6A;margin-bottom:10px;letter-spacing:0.04em;}
 .r-tags{
   width:100%;display:flex;flex-wrap:wrap;
-  gap:8px;margin-bottom:20px;
+  gap:8px;margin-bottom:22px;
 }
 .r-tag{
-  background:#f2f2f2;color:#333;
-  font-size:13px;font-weight:500;
-  padding:6px 14px;border-radius:100px;
+  background:#FFFDF9;color:#2C1810;
+  font-size:12px;font-weight:500;
+  padding:5px 11px;border-radius:4px;
+  border:1px solid #C8B4A0;
+  letter-spacing:0.02em;
 }
+
+/* PCI section */
+.r-pci-section{
+  width:100%;margin-bottom:20px;
+}
+.r-pci-label{
+  font-size:12px;color:#8A7A6A;
+  margin-bottom:10px;letter-spacing:0.04em;
+}
+.pci-row{
+  display:flex;align-items:center;
+  gap:10px;margin-bottom:8px;
+}
+.pci-axis-name{
+  font-size:12px;color:#8A7A6A;
+  width:38px;flex-shrink:0;
+}
+.pci-bar-wrap{
+  flex:1;height:6px;
+  background:#E8D8C8;border-radius:3px;
+  overflow:hidden;
+}
+.pci-bar-fill{
+  height:100%;background:#4A6741;
+  border-radius:3px;
+  transition:width .7s cubic-bezier(.4,0,.2,1);
+}
+.pci-clarity{
+  font-size:11px;color:#8A7A6A;
+  width:52px;text-align:right;flex-shrink:0;
+}
+
+/* Secondary rodent */
+.r-sec-card{
+  width:100%;background:#F0EBE3;
+  border:1px solid #D8C8B4;border-radius:16px;
+  padding:14px 16px;
+  display:flex;align-items:center;
+  gap:14px;margin-bottom:20px;
+}
+.r-sec-img-box{
+  width:56px;height:56px;
+  background:#E4DDD5;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.r-sec-img-box img{
+  width:44px;height:44px;
+  object-fit:contain;
+  image-rendering:pixelated;
+}
+.r-sec-info{flex:1;min-width:0;}
+.r-sec-label{font-size:11px;color:#8A7A6A;margin-bottom:2px;}
+.r-sec-name{font-size:18px;font-weight:700;color:#2C1810;margin-bottom:1px;}
+.r-sec-tl{font-size:12px;color:#8A7A6A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
 .r-desc{
-  width:100%;font-size:15px;line-height:1.78;
-  color:#333;margin-bottom:28px;
+  width:100%;font-size:15px;line-height:1.8;
+  color:#4A3828;margin-bottom:28px;
 }
 
 .r-actions{width:100%;display:flex;flex-direction:column;gap:10px;}
 .r-share{
-  width:100%;height:52px;background:#111;color:#fff;
+  width:100%;height:52px;background:#2C1810;color:#FAF7F2;
   border:none;border-radius:100px;
   font-size:16px;font-weight:600;cursor:pointer;
   font-family:inherit;
@@ -341,8 +421,8 @@ body{
 }
 .r-share:active{opacity:.75;}
 .r-retry{
-  width:100%;height:52px;background:#fff;color:#111;
-  border:1.5px solid #ddd;border-radius:100px;
+  width:100%;height:52px;background:#FFFDF9;color:#2C1810;
+  border:1.5px solid #D8C8B4;border-radius:100px;
   font-size:16px;font-weight:500;cursor:pointer;
   font-family:inherit;
   -webkit-tap-highlight-color:transparent;
@@ -350,15 +430,15 @@ body{
 }
 .r-retry:active{opacity:.72;}
 .r-wechat-hint{
-  font-size:12px;color:#bbb;text-align:center;
-  margin-top:4px;display:none;
+  font-size:12px;color:#B8A898;text-align:center;
+  margin-top:2px;display:none;
 }
 
 /* ── TOAST ─────────────────────────────────────────── */
 #toast{
   position:fixed;bottom:90px;left:50%;
   transform:translateX(-50%) translateY(8px);
-  background:rgba(0,0,0,.8);color:#fff;
+  background:rgba(44,24,16,.85);color:#FAF7F2;
   padding:10px 22px;border-radius:100px;
   font-size:14px;font-weight:500;
   white-space:nowrap;pointer-events:none;
@@ -418,6 +498,11 @@ body{
         <span id="lt2z">中</span><span id="lt2e">EN</span>
       </div>
     </div>
+    <div class="r-torn-edge">
+      <svg viewBox="0 0 480 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,32 L0,20 Q8,12 16,18 Q24,24 34,16 Q44,8 54,14 Q64,20 76,10 Q88,0 100,8 Q112,16 122,8 Q132,0 144,8 Q156,16 166,10 Q176,4 188,12 Q200,20 212,14 Q224,8 234,16 Q244,24 256,16 Q268,8 278,14 Q288,20 300,12 Q312,4 322,12 Q332,20 344,12 Q356,4 366,12 Q376,20 388,10 Q400,0 412,8 Q424,16 434,8 Q444,0 456,8 Q468,16 480,10 L480,32 Z" fill="#FFFDF9"/>
+      </svg>
+    </div>
     <div class="r-body">
       <div class="r-animal-card"><img id="r-img" src="" alt=""></div>
       <div class="r-label" id="r-label"></div>
@@ -429,6 +514,20 @@ body{
       </div>
       <div class="r-tags-lbl" id="r-tags-lbl"></div>
       <div class="r-tags" id="r-tags"></div>
+      <div class="r-pci-section" id="r-pci-section" style="display:none">
+        <div class="r-pci-label" id="r-pci-label"></div>
+        <div id="r-pci"></div>
+      </div>
+      <div id="r-secondary" style="display:none">
+        <div class="r-sec-card">
+          <div class="r-sec-img-box"><img id="r-sec-img" src="" alt=""></div>
+          <div class="r-sec-info">
+            <div class="r-sec-label" id="r-sec-label"></div>
+            <div class="r-sec-name" id="r-sec-name"></div>
+            <div class="r-sec-tl" id="r-sec-tl"></div>
+          </div>
+        </div>
+      </div>
       <div class="r-desc" id="r-desc"></div>
       <div class="r-actions">
         <button class="r-share" id="r-share" onclick="shareResult()"></button>
@@ -443,11 +542,8 @@ body{
 
 <script>
 // ═══════════════════════════════════════════════════════
-// DATA
+// RODENT DATA
 // ═══════════════════════════════════════════════════════
-
-const KEYS = ['HM','SQ','CP','CK','MR','CN','GP','NT'];
-
 const R = {
   HM:{
     img:'pic/hamster.png',
@@ -483,7 +579,7 @@ const R = {
   },
   CP:{
     img:'pic/capybara.png',
-    name:{zh:'水豚鼠',en:'Capybara'},
+    name:{zh:'水豚',en:'Capybara'},
     tl:{zh:'行走的情绪稳定机器',en:'The Unbothered One'},
     qt:{zh:'随便，都行，挺好的',en:'Whatever, all good, fine by me'},
     tags:[
@@ -579,138 +675,298 @@ const R = {
   }
 };
 
+// ═══════════════════════════════════════════════════════
+// QUESTION DATA
+// ═══════════════════════════════════════════════════════
 const Q = [
   {
-    mascot:'HM',
-    hint:{zh:'奶酪，分还是不分',en:'To share or not to share the cheese'},
-    text:{zh:'你发现了一大块奶酪，但够两只鼠吃。旁边有只不认识的鼠在看着你',en:'You find a huge chunk of cheese — enough for two mice. An unfamiliar mouse nearby is watching you.'},
+    hint:{zh:'奶酪够两只吃',en:'Enough cheese for two'},
+    text:{zh:'你发现了一大块奶酪，够两只鼠吃。旁边有只不认识的鼠在看着你',en:"You find a huge chunk of cheese — enough for two. A stranger mouse nearby is watching."},
     opts:[
-      {t:{zh:'分一半给它，交个朋友',en:'Share half — make a friend'},s:[['GP',2],['CK',1]]},
-      {t:{zh:'假装没看见，先把自己那份藏好',en:'Pretend not to notice, hide your share first'},s:[['HM',2],['NT',1]]},
-      {t:{zh:'观察它一会儿，再决定要不要分',en:'Watch it for a while, then decide whether to share'},s:[['MR',2],['CN',1]]}
+      {t:{zh:'分一半给它，交个朋友',en:'Share half — make a friend'},s:[['S',2],['H',1]]},
+      {t:{zh:'假装没看见，叼着跑了',en:"Pretend not to notice, grabbed it and ran"},s:[['S',-1],['A',1]]},
+      {t:{zh:'切了一小块意思意思，剩下藏起来',en:"Cut off a small piece, hid the rest"},s:[['A',1]]}
     ]
   },
   {
-    mascot:'CK',
-    hint:{zh:'这时候你第一个动作是什么',en:"What's your first move"},
-    text:{zh:'好朋友被猫盯上了，你在旁边',en:'Your best friend is being stalked by a cat. You\'re right there.'},
-    opts:[
-      {t:{zh:'立刻冲出去转移猫的注意力',en:'Rush out immediately to distract the cat'},s:[['CK',2],['SQ',1]]},
-      {t:{zh:'拼命找东西扔过去吓猫',en:'Frantically throw things to scare the cat away'},s:[['NT',2],['MR',1]]},
-      {t:{zh:'大叫让它快跑，然后一起逃',en:'Yell for it to run, then flee together'},s:[['GP',2],['CP',1]]}
-    ]
-  },
-  {
-    mascot:'SQ',
-    hint:{zh:'要不要钻进去',en:'Do you dare explore it'},
-    text:{zh:'你找到了一条从没走过的新隧道',en:"You find a tunnel you've never explored before."},
-    opts:[
-      {t:{zh:'直接钻进去，不知道通向哪才更好玩',en:"Dive in right away — not knowing where it leads makes it better"},s:[['SQ',2],['CK',1]]},
-      {t:{zh:'记下位置，下次多带几只鼠一起来探',en:'Note the location, come back with more mice next time'},s:[['GP',2],['MR',1]]},
-      {t:{zh:'在入口闻了闻，觉得气味不对，算了',en:'Sniff the entrance — something smells off. Never mind.'},s:[['HM',2],['CN',1]]}
-    ]
-  },
-  {
-    mascot:'MR',
-    hint:{zh:'一个人独处的时候',en:'What you do when alone'},
-    text:{zh:'今天下雨，你窝在巢里，你在干嘛',en:"It's raining. You're tucked in your nest. What are you doing?"},
-    opts:[
-      {t:{zh:'把所有存粮重新数了一遍又一遍',en:'Counting and recounting all your stored food'},s:[['HM',2],['NT',1]]},
-      {t:{zh:'脑子里突然冒出一个很好的想法，但睡着了',en:'A great idea pops into your head — but you fall asleep'},s:[['CN',2],['MR',1]]},
-      {t:{zh:'拉着旁边的鼠一起玩，不然太无聊了',en:'Drag the mouse next to you into playing — too boring otherwise'},s:[['GP',2],['CK',1]]}
-    ]
-  },
-  {
-    mascot:'CN',
     hint:{zh:'你的第一反应是',en:'Your first instinct'},
-    text:{zh:'你正在吃东西，突然听到很大的脚步声',en:'You\'re eating when you suddenly hear very loud footsteps.'},
+    text:{zh:'好朋友被猫盯上了，你在旁边',en:"Your best friend is being stalked by a cat. You're right there."},
     opts:[
-      {t:{zh:'食物都不要了，直接跑',en:'Abandon the food and just run'},s:[['SQ',2],['CP',1]]},
-      {t:{zh:'叼着食物一起跑',en:'Grab the food and run with it'},s:[['HM',2],['NT',1]]},
-      {t:{zh:'先蹲下来判断方向，再决定跑不跑',en:'Crouch down, figure out the direction, then decide'},s:[['MR',2],['CN',1]]}
+      {t:{zh:'冲出去转移猫的注意力',en:'Rush out to distract the cat'},s:[['S',1],['D',-2]]},
+      {t:{zh:'找东西扔过去，同时大喊让它跑',en:'Throw something and yell for it to run'},s:[['D',-1],['A',1]]},
+      {t:{zh:'在旁边快速评估了一下猫的体型，再决定怎么出手',en:"Quickly assessed the cat's size before deciding"},s:[]}
     ]
   },
   {
-    mascot:'GP',
-    hint:{zh:'面对竞争你怎么做',en:'How you handle competition'},
-    text:{zh:'你发现了一个超级完美的筑巢地点，但另一只鼠先到了',en:'You find the perfect nesting spot — but another mouse got there first.'},
+    hint:{zh:'回家的路被挡了',en:'Something blocking your way home'},
+    text:{zh:'你发现有只猫在你回家的必经之路上睡着了',en:"You find a cat sound asleep right in the middle of your only path home."},
     opts:[
-      {t:{zh:'上去交涉，看能不能一起住',en:'Go negotiate — maybe you can share it'},s:[['GP',2],['CK',1]]},
-      {t:{zh:'在旁边另起炉灶，暗暗把自己那个搭得更好',en:'Set up next door and quietly build yours even better'},s:[['NT',2],['MR',1]]},
-      {t:{zh:'算了，世界这么大肯定还有别的地方',en:"Whatever, the world is big — there's got to be another spot"},s:[['CP',2],['SQ',1]]}
+      {t:{zh:'绕远路回去，多走二十分钟也值得',en:'Take the long way — twenty extra minutes is worth it'},s:[['D',1],['A',1]]},
+      {t:{zh:'屏住呼吸，从它旁边慢慢蹭过去',en:'Hold your breath and slowly creep past it'},s:[['D',1],['A',-1]]},
+      {t:{zh:'等了一会儿，发现它没醒，干脆在原地也睡了',en:"Waited a while — it didn't wake up, so you just fell asleep there too"},s:[['A',-2]]}
     ]
   },
   {
-    mascot:'NT',
-    hint:{zh:'群体决策时刻',en:'Group decision moment'},
-    text:{zh:'鼠群要集体搬家，大家都在讨论去哪',en:"The colony is relocating. Everyone's debating where to go."},
+    hint:{zh:'雨天的你在干嘛',en:'You on a rainy day'},
+    text:{zh:'今天下雨，你窝在巢里',en:"It's raining. You're tucked in your nest."},
     opts:[
-      {t:{zh:'我已经提前探好三条路线了',en:'I already scouted three routes in advance'},s:[['NT',2],['MR',1]]},
-      {t:{zh:'跟着大家走，路上负责活跃气氛',en:'Follow the group and keep spirits high along the way'},s:[['GP',2],['CK',1]]},
-      {t:{zh:'意见随便，但希望新地方安静一点',en:'Don\'t care where, just hope the new place is quiet'},s:[['CN',2],['HM',1]]}
+      {t:{zh:'把所有存粮数了一遍又一遍',en:'Counting all your stored food, again and again'},s:[['S',-1],['A',1]]},
+      {t:{zh:'脑子里冒出一个很好的想法，但睡着了',en:"A great idea popped into your head — but you fell asleep"},s:[['S',-1],['D',1]]},
+      {t:{zh:'拉着旁边的鼠一起发呆，反正大家都没事干',en:"Dragged the mouse next to you to just zone out together"},s:[['S',2],['A',-1]]}
     ]
   },
   {
-    mascot:'SQ',
-    hint:{zh:'遇到麻烦怎么办',en:'What to do when lost'},
-    text:{zh:'你独自出去觅食，迷路了',en:'You went foraging alone and got lost.'},
+    hint:{zh:'危险来了',en:'Danger approaching'},
+    text:{zh:'你正在吃东西，突然听到巨大的脚步声',en:"You're eating when you suddenly hear massive footsteps."},
     opts:[
-      {t:{zh:'往有气味的方向走，鼻子不会骗我',en:"Follow the scents — my nose won't lie"},s:[['SQ',2],['CK',1]]},
-      {t:{zh:'原地等，等天黑了再摸索回去',en:'Stay put, wait for dark, then feel my way back'},s:[['HM',2],['MR',1]]},
-      {t:{zh:'开始在脑子里复盘来时的路',en:'Start mentally retracing the path I came from'},s:[['NT',2],['CN',1]]}
+      {t:{zh:'食物不要了，先跑再说',en:'Leave the food — run first, ask questions later'},s:[['D',-1],['A',-1]]},
+      {t:{zh:'叼着食物一起跑',en:'Grabbed the food and ran with it'},s:[['A',1]]},
+      {t:{zh:'先蹲下来听方向，判断完再决定动不动',en:'Crouched down, listened for the direction, then decided'},s:[['D',1],['A',1]]}
     ]
   },
   {
-    mascot:'GP',
-    hint:{zh:'社交负担上线了',en:'Social obligation incoming'},
-    text:{zh:'有只新鼠刚加入鼠群，一直跟着你',en:'A new mouse just joined the colony and keeps following you around.'},
+    hint:{zh:'别人占了你的地方',en:'Someone took your spot'},
+    text:{zh:'你发现了一个完美的筑巢地点，但另一只鼠先到了',en:"You found the perfect nesting spot — but another mouse got there first."},
     opts:[
-      {t:{zh:'带它熟悉环境，反正我也没事干',en:"Show it around — I'm free anyway"},s:[['GP',2],['CP',1]]},
-      {t:{zh:'给它指了个方向，剩下靠它自己',en:'Point it in a direction; the rest is up to it'},s:[['NT',2],['SQ',1]]},
-      {t:{zh:'有点烦，但忍着没说，找了个借口溜了',en:'Slightly annoyed, held it in, found an excuse and slipped away'},s:[['CN',2],['HM',1]]}
+      {t:{zh:'上去搭话，看能不能一起住',en:'Go chat, see if you can share it'},s:[['S',2],['D',-1]]},
+      {t:{zh:'在旁边另起炉灶，把自己那个建得更好',en:"Set up next door and quietly build yours even better"},s:[['S',-2],['D',1]]},
+      {t:{zh:'算了，世界很大，肯定还有别的地方',en:"Whatever, there's got to be another spot somewhere"},s:[['A',-2]]}
     ]
   },
   {
-    mascot:'CK',
-    hint:{zh:'这种时刻最能暴露你',en:'This moment reveals you'},
-    text:{zh:'你藏了很久的食物被别人吃了',en:"Food you've been carefully hoarding got eaten by someone else."},
+    hint:{zh:'大家都去了但你不用去',en:'Everyone else is going'},
+    text:{zh:'鼠群决定今晚一起出去找吃的，但你其实已经囤够了',en:"The colony decides to go foraging tonight, but you've already stored enough."},
     opts:[
-      {t:{zh:'当场质问是谁干的',en:'Confront whoever did it on the spot'},s:[['CK',2],['SQ',1]]},
-      {t:{zh:'默默又去囤了更多，这次藏得更深',en:'Quietly go hoard even more, hidden deeper this time'},s:[['HM',2],['NT',1]]},
-      {t:{zh:'算了，但内心记住了这件事',en:'Let it go outwardly — but mentally noted it'},s:[['MR',2],['CN',1]]}
+      {t:{zh:'还是去了，出去转转也好',en:"Went anyway — a wander never hurts"},s:[['S',2],['A',-1]]},
+      {t:{zh:'没去，但留了个位置等它们回来分享',en:"Didn't go, but left a spot for them to share when they returned"},s:[['S',1],['H',1],['D',1]]},
+      {t:{zh:'没去，一个人把今天的存粮又整理了一遍',en:"Stayed home and reorganised your stores one more time"},s:[['S',-2],['A',1]]}
     ]
   },
   {
-    mascot:'CN',
-    hint:{zh:'你的生物钟是什么',en:"What's your biological clock"},
+    hint:{zh:'迷路了',en:'You got lost'},
+    text:{zh:'你独自觅食，迷路了',en:"You went foraging alone and got lost."},
+    opts:[
+      {t:{zh:'往有气味的方向走，鼻子不会骗我',en:"Follow the scents — my nose won't lie"},s:[['D',-2],['A',-1]]},
+      {t:{zh:'原地等，等天黑了再慢慢摸索',en:"Stay put, wait until dark, feel your way back slowly"},s:[['S',-1],['A',1]]},
+      {t:{zh:'在脑子里把来时的路复盘了一遍',en:"Mentally retraced the path you came from"},s:[['D',1],['S',-1]]}
+    ]
+  },
+  {
+    hint:{zh:'新成员跟着你',en:'New mouse follows you'},
+    text:{zh:'有只新鼠加入鼠群，一直跟着你',en:"A new mouse joined the colony and keeps following you around."},
+    opts:[
+      {t:{zh:'带它到处转，反正我也没事',en:"Show it around — you're free anyway"},s:[['S',2],['A',-1]]},
+      {t:{zh:'指了个方向让它自己探索',en:"Pointed it in a direction, let it explore on its own"},s:[['S',-1],['D',1]]},
+      {t:{zh:'有点烦，但忍着没说，找了个借口溜了',en:"Slightly annoyed, held it in, found an excuse to slip away"},s:[['S',-2],['A',1]]}
+    ]
+  },
+  {
+    hint:{zh:'粮食不见了',en:'Your food is gone'},
+    text:{zh:'你藏了很久的粮食被别的鼠吃了',en:"Food you'd carefully stored got eaten by another mouse."},
+    opts:[
+      {t:{zh:'当场问是谁干的',en:"Asked on the spot who did it"},s:[['S',1],['D',-2]]},
+      {t:{zh:'什么都没说，但悄悄把剩下的藏得更深',en:"Said nothing, quietly hid the rest even deeper"},s:[['S',-2],['A',1]]},
+      {t:{zh:'算了，但这件事在心里记了很久',en:"Let it go — but remembered it for a long time"},s:[['D',1],['A',1]]}
+    ]
+  },
+  {
+    hint:{zh:'深夜的你',en:'You at night'},
     text:{zh:'天黑了，大家都睡了，你呢',en:"It's dark. Everyone's asleep. What about you?"},
     opts:[
-      {t:{zh:'也睡了，睡眠是最重要的',en:'Also sleeping — sleep is the most important thing'},s:[['CP',2],['GP',1]]},
-      {t:{zh:'正是我活动的好时机',en:'Perfect time for me to be active'},s:[['CN',2],['NT',1]]},
-      {t:{zh:'睡不着，脑子一直转',en:"Can't sleep, mind keeps spinning"},s:[['MR',2],['HM',1]]}
+      {t:{zh:'也睡了，明天还要出去找吃的',en:"Also asleep — still have to go out tomorrow"},s:[['A',-2],['D',1]]},
+      {t:{zh:'正是我活动的好时候，出去转一圈',en:"Perfect time to be active, went out for a wander"},s:[['S',-1],['D',-1],['A',-1]]},
+      {t:{zh:'睡不着，脑子一直转',en:"Can't sleep, mind keeps spinning"},s:[['A',1]]}
     ]
   },
   {
-    mascot:'CP',
-    hint:{zh:'认真想想，这是你真实的向往',en:'Think carefully — your true desire'},
-    text:{zh:'如果你可以选，你最想过哪种鼠生',en:'If you could choose, what kind of rodent life would you want?'},
+    hint:{zh:'直觉选词，不要想太多',en:"Pick a word — don't overthink it"},
+    text:{zh:'下面几个词，哪个最像你？',en:"Which of these words feels most like you?"},
     opts:[
-      {t:{zh:'每天到处跑，什么都见识一遍',en:'Explore everywhere, experience everything'},s:[['SQ',2],['CK',1]]},
-      {t:{zh:'有几个真正信任的鼠，窝在一起就够了',en:"A few truly trusted mice, snuggled up together — that's enough"},s:[['GP',2],['MR',1]]},
-      {t:{zh:'找个没人打扰的地方，安安静静过自己的',en:'Find somewhere undisturbed, live quietly on my own'},s:[['CN',2],['HM',1]]}
+      {t:{zh:'温暖',en:'Warm'},s:[['S',2],['H',1],['A',-1]]},
+      {t:{zh:'锋利',en:'Sharp'},s:[['S',-1],['D',-2]]},
+      {t:{zh:'精准',en:'Precise'},s:[['D',1],['S',-1]]},
+      {t:{zh:'丰盛',en:'Abundant'},s:[['A',-1]]}
+    ]
+  },
+  {
+    hint:{zh:'第一眼看到什么',en:'Where does your eye land first?'},
+    text:{zh:'你走进一个鼠群广场，第一眼注意到什么？',en:"You walk into a mouse colony square. What do you notice first?"},
+    opts:[
+      {t:{zh:'中间那堆正在玩的鼠',en:'The cluster of mice playing in the middle'},s:[['S',2],['D',-1]]},
+      {t:{zh:'角落里最大的那堆食物',en:'The biggest pile of food in the corner'},s:[['S',-1],['H',-1],['A',1]]},
+      {t:{zh:'有几个出口，哪个离得最近',en:'How many exits there are, and which is closest'},s:[['D',1],['A',1]]},
+      {t:{zh:'远处有一只鼠在独自发呆',en:'A lone mouse in the distance, just sitting there'},s:[['S',-2],['A',-1]]}
+    ]
+  },
+  {
+    hint:{zh:'荒诞题，放松一下',en:'An absurd one — relax'},
+    text:{zh:'你突然变成了人类大小，第一件事是？',en:"You suddenly grow to human size. First thing you do?"},
+    opts:[
+      {t:{zh:'去找其他鼠，让大家看看我',en:"Go find the other mice, show everyone"},s:[['S',2],['D',-2]]},
+      {t:{zh:'先把所有粮食搬回洞里再说',en:"Move all the food into your burrow first"},s:[['S',-1],['H',-1],['A',1]]},
+      {t:{zh:'研究一下这个身体能做什么',en:"Study what this body can do"},s:[['D',1],['A',-1]]}
+    ]
+  },
+  {
+    hint:{zh:'这题没有好答案',en:'No comfortable answer here'},
+    text:{zh:'仓库里的粮食只够三天，但你朋友什么都没存',en:"The pantry only has enough for three days, but your friend stored nothing."},
+    opts:[
+      {t:{zh:'分给它，一起挨饿好过它一只',en:"Share it — going hungry together beats watching them starve"},s:[['H',1],['S',1],['A',-1]]},
+      {t:{zh:'给它一点点，剩下的我要留着',en:"Give a small amount, keep the rest"},s:[['H',-1],['A',1]]},
+      {t:{zh:'告诉它哪里能找到食物，但不分自己的',en:"Tell it where to find food, but don't share your own"},s:[['H',-1],['D',1],['S',-1]]}
+    ]
+  },
+  {
+    hint:{zh:'这是你真正的选择',en:'Your true preference'},
+    text:{zh:'如果可以选，你最想过哪种鼠生？',en:"If you could choose, what kind of rodent life would you want?"},
+    opts:[
+      {t:{zh:'每天到处跑，什么都见识一遍',en:'Running everywhere every day, experiencing everything'},s:[['S',1],['D',-2],['A',-1]]},
+      {t:{zh:'有几只真正信任的鼠，窝在一起就够了',en:"A few truly trusted mice, tucked together — that's enough"},s:[['S',2],['D',1],['H',1]]},
+      {t:{zh:'找个没人打扰的地方，安静过自己的',en:"Find somewhere undisturbed, live quietly alone"},s:[['S',-2],['D',1],['A',-1]]},
+      {t:{zh:'有足够多的存粮，什么都不缺',en:"Enough stored food, wanting for nothing"},s:[['H',-1],['A',-1],['S',-1]]}
+    ]
+  },
+  {
+    hint:{zh:'然后你会怎么做',en:'What do you do next?'},
+    text:{zh:'你找到了一个特别舒服的睡觉角落，这时候来了只很累的鼠',en:"You've found the perfect cosy sleeping corner. Then a very tired mouse shows up."},
+    opts:[
+      {t:{zh:'让它进来，挤一挤也没事',en:"Let it in — a bit of squishing is fine"},s:[['H',1],['S',1]]},
+      {t:{zh:'告诉它旁边有个还不错的地方',en:"Tell it there's a decent spot nearby"},s:[['H',1],['D',1]]},
+      {t:{zh:'假装睡着了',en:"Pretend to be asleep"},s:[['H',-1],['S',-1]]}
+    ]
+  },
+  {
+    hint:{zh:'好运来了',en:'Lucky day'},
+    text:{zh:'你今天运气特别好，找到的食物比平时多三倍',en:"You're having an unusually lucky day — found three times more food than usual."},
+    opts:[
+      {t:{zh:'回去叫大家一起来',en:"Go back and call everyone over"},s:[['H',1],['S',2]]},
+      {t:{zh:'先自己吃饱，剩下的带回去',en:"Eat your fill first, bring back the rest"},s:[['H',-1],['A',1]]},
+      {t:{zh:'全部搬回去存着，以后再说',en:"Move it all back to store, deal with it later"},s:[['H',-1],['A',2]]}
     ]
   }
 ];
 
+const Q_SECRET = {
+  hint:{zh:'然后呢',en:'And then what?'},
+  text:{zh:'你把食物藏好之后，第一件事是？',en:"After hiding your food safely, what's the first thing you do?"},
+  opts:[
+    {t:{zh:'去看朋友有没有事',en:"Go check if your friend is okay"},s:[['S',2],['H',1]]},
+    {t:{zh:'数了数，发现少了两口，皱了皱眉',en:"Counted it — two bites missing. You frowned."},s:[['A',2],['H',-1]]},
+    {t:{zh:'什么都没想，直接睡了',en:"Didn't think about anything, just went to sleep"},s:[['A',-2]]}
+  ]
+};
+
+// ═══════════════════════════════════════════════════════
+// 16-TYPE RESULT TABLE  (base rodent + H axis)
+// ═══════════════════════════════════════════════════════
+const RESULTS16 = {
+  'CK_H':{
+    name:{zh:'冲出去再说的热心肠',en:'Act First, Ask Questions Later'},
+    tags:[{zh:'先行动后思考',en:'Act then think'},{zh:'藏不住事情',en:"Can't keep a secret"},{zh:'朋友圈救火队',en:'Friend group firefighter'},{zh:'给了就不后悔',en:'No regrets giving'}],
+    desc:{zh:'发现危险第一个冲上去，发现好吃的第一个分出去。能量高，控制力低，但你身边有这只鼠是一件很幸运的事。',en:"First to charge at danger, first to share the food. High energy, low impulse control — but having this mouse by your side is genuinely lucky."}
+  },
+  'CK_N':{
+    name:{zh:'焦虑社交发动机',en:'Anxious Social Engine'},
+    tags:[{zh:'永远在找下一件事',en:'Always onto the next thing'},{zh:'嘴上说随便其实很在意',en:"Says 'whatever' but actually minds"},{zh:'偷偷藏了三份备用',en:'Three backup stashes'},{zh:'热闹是真的喜欢',en:'Genuinely loves the crowd'}],
+    desc:{zh:'热闹是真的喜欢，焦虑也是真的有。内心有一份属于自己的小账本，从不轻易示人。',en:"The crowd is genuinely loved, the anxiety is genuinely there. There's a private ledger inside that rarely gets shown."}
+  },
+  'SQ_H':{
+    name:{zh:'自带节日氛围的散财童子',en:'Walking Festival Energy'},
+    tags:[{zh:'说走就走',en:'Always ready to go'},{zh:'请客不眨眼',en:'Treats without blinking'},{zh:'明天的事明天再说',en:"Tomorrow's problems are tomorrow's"},{zh:'活在当下',en:'Lives in the moment'}],
+    desc:{zh:'什么都愿意分，什么都不怎么担心。不是因为有多少，是因为根本没在算。',en:"Willing to share anything, not really worried about anything. Not because of abundance — because the counting never started."}
+  },
+  'SQ_N':{
+    name:{zh:'快乐的机会主义者',en:'Happy Opportunist'},
+    tags:[{zh:'当下第一',en:'Present moment first'},{zh:'看起来慷慨其实很精',en:'Looks generous, actually calculates'},{zh:'囤的是体验不是东西',en:'Hoards experiences not things'},{zh:'抢先一步',en:'Always one step ahead'}],
+    desc:{zh:'抢先一步，但抢到了也未必给别人。活在当下，对自己最舍得。',en:"Always one step ahead, but getting there first doesn't mean sharing. Lives in the moment, most generous with itself."}
+  },
+  'CP_H':{
+    name:{zh:'人间清醒暖炉',en:'Clear-Eyed Warmth'},
+    tags:[{zh:'不慌不忙',en:'Never in a hurry'},{zh:'谁来都欢迎',en:"Everyone's welcome"},{zh:'真的不在意那点东西',en:"Genuinely doesn't care about the stuff"},{zh:'最稳的存在',en:'Most stable presence'}],
+    desc:{zh:'想清楚了才行动，但行动的结果经常是把东西分出去。是鼠群里最让大家安心的那只。',en:"Thinks it through before acting, but often acts by giving things away. The one that makes everyone in the colony feel safe."}
+  },
+  'CP_N':{
+    name:{zh:'温水里的计划者',en:'The Measured Planner'},
+    tags:[{zh:'外表随和内心有数',en:'Calm outside, calculated inside'},{zh:'想清楚再给',en:'Thinks before giving'},{zh:'不吃亏但也不亏待别人',en:"Won't be cheated, won't cheat"},{zh:'账算得很清楚',en:'Keeps a very clear account'}],
+    desc:{zh:'看起来什么都无所谓，但问他借东西他会告诉你还的时间。随和是真的，但不是傻。',en:"Looks like nothing matters, but ask to borrow something and it'll tell you exactly when to return it. Genuinely easygoing, but not naive."}
+  },
+  'GP_H':{
+    name:{zh:'操心别人胜过操心自己',en:'Everyone Else First'},
+    tags:[{zh:'共情过载',en:'Empathy overload'},{zh:'给了还不放心',en:'Gave it and still worried'},{zh:'朋友有难比自己有难还急',en:"More upset by your problems than their own"},{zh:'暖但容易耗尽',en:'Warm but easily drained'}],
+    desc:{zh:'想清楚了还是分出去了，然后开始担心对方过得好不好。给的时候全力以赴，给完开始内耗。',en:"Thought it through and gave it anyway, then started worrying if the other mouse was okay. All-in when giving, all-in at second-guessing after."}
+  },
+  'GP_N':{
+    name:{zh:'内耗型暖鼠',en:'The Overthinking Giver'},
+    tags:[{zh:'想给但舍不得',en:"Wants to give but can't let go"},{zh:'纠结中度过每一天',en:'Every day a dilemma'},{zh:'最后给了然后后悔',en:'Gave it then regretted it'},{zh:'在意所有人',en:'Cares about everyone'}],
+    desc:{zh:'在意别人，但也非常在意自己的那份。每次分东西都要思考很久，然后睡前还是会想。',en:"Cares about others, but also very much about its own share. Thinks a long time before sharing, and still thinks about it before bed."}
+  },
+  'HM_H':{
+    name:{zh:'嘴硬心软的囤货员',en:'Soft-Hearted Hoarder'},
+    tags:[{zh:'说不在乎其实很在乎',en:"Says it doesn't matter but it does"},{zh:'冲动给完了又后悔',en:'Impulsively gave it, then regretted'},{zh:'藏起来又拿出来',en:'Hid it then took it back out'},{zh:'不承认自己很暖',en:"Won't admit being warm"}],
+    desc:{zh:'明明准备囤着，但一时冲动全分出去了，然后自己默默再囤一份。从不承认这件事。',en:"Was going to hoard it all, then impulsively gave it away, then quietly built up a new stash. Will never acknowledge this happened."}
+  },
+  'HM_N':{
+    name:{zh:'焦虑囤积核心玩家',en:'Full Anxiety Hoarder Mode'},
+    tags:[{zh:'存粮永远不够',en:'Never enough stored'},{zh:'一个人扛所有',en:'Carries it all alone'},{zh:'数了又数',en:'Counted it again'},{zh:'不解释不分享',en:'No explanations, no sharing'}],
+    desc:{zh:'标准形态。一个人、存很多、非常焦虑、不怎么给。这是仓鼠的自然状态，没有什么好解释的。',en:"Standard configuration. Solo, heavily stocked, deeply anxious, rarely giving. This is the hamster's natural state — no explanation needed."}
+  },
+  'NT_H':{
+    name:{zh:'低调的及时雨',en:'The Quiet Helper'},
+    tags:[{zh:'不声不响帮了你',en:'Helped you without saying'},{zh:'给完就走',en:'Gave and left'},{zh:'从不提起',en:'Never mentions it'},{zh:'动作比嘴快',en:'Actions before words'}],
+    desc:{zh:'不需要你感谢，给了就给了。很多鼠不知道这只鼠帮过自己，它也不打算说。',en:"No thanks needed — gave it, done. Many mice don't know this one helped them. It doesn't plan to mention it."}
+  },
+  'NT_N':{
+    name:{zh:'独行快手',en:'The Silent Achiever'},
+    tags:[{zh:'不解释',en:'No explanation'},{zh:'做完了才让你知道',en:"Tells you after it's done"},{zh:'成果是自己的',en:'Results are mine'},{zh:'效率第一',en:'Efficiency first'}],
+    desc:{zh:'一个人完成，成果不打算分享。不是自私，是不觉得有必要。',en:"Does it alone, doesn't plan to share the results. Not selfish — just doesn't see the point."}
+  },
+  'CN_H':{
+    name:{zh:'想了很久最后还是给了',en:'Overthought It, Gave Anyway'},
+    tags:[{zh:'脑内争论三小时',en:'Three hours of internal debate'},{zh:'给的时候装作随便',en:"Pretends it's casual when giving"},{zh:'其实很在乎你有没有收到',en:'Actually cares a lot if you got it'},{zh:'记得很久',en:'Remembers for a long time'}],
+    desc:{zh:'思考时间是给予量的三倍，但最后还是给了。不说出来，但记得很久。',en:"Thinking time is three times the giving amount, but gives in the end anyway. Doesn't say it, but remembers for a long time."}
+  },
+  'CN_N':{
+    name:{zh:'深夜思考型囤积者',en:'Deep-Night Hoarder-Thinker'},
+    tags:[{zh:'想通了更焦虑',en:'Thinking it through made it worse'},{zh:'东西是自己的',en:'Things are mine'},{zh:'但会替别人担心',en:'But worries about others'},{zh:'账本从未关闭',en:'Mental account never closes'}],
+    desc:{zh:'东西留着，但脑子里在替别人想。独处、精算、表面冷静，内心账本从未真正关闭过。',en:"Keeps its things, but thinks for others in its head. Alone, precise, calm on the surface — the internal ledger never truly closes."}
+  },
+  'MR_H':{
+    name:{zh:'不动声色的赠予者',en:'The Unannounced Giver'},
+    tags:[{zh:'给了你不知道',en:"Gave it and you didn't know"},{zh:'从不主动说',en:'Never mentions it'},{zh:'想清楚了就放手',en:'Thinks it through then lets go'},{zh:'独处但不自私',en:'Alone but not selfish'}],
+    desc:{zh:'一个人待着，想清楚了，然后默默把东西给出去。不求回报，也不解释。',en:"Stays alone, thinks it through, then quietly gives things away. No expectation of return, no explanation."}
+  },
+  'MR_N':{
+    name:{zh:'最难打扰的存在',en:'The Self-Sufficient One'},
+    tags:[{zh:'不急不给',en:'Not rushed, not giving'},{zh:'早就想通了',en:'Already made peace with it'},{zh:'自己过得很好谢谢',en:'Doing just fine, thanks'},{zh:'完全不需要别人',en:'Needs no one at all'}],
+    desc:{zh:'一个人、不慌、不分。不是小气，是真的觉得自己刚好够用，不需要更多，也不需要给出去。',en:"Alone, unbothered, not sharing. Not stingy — genuinely feels it has just enough, doesn't need more, doesn't need to give any away."}
+  }
+};
+
+console.log('[老鼠PRO v3] Q:', Q.length, 'Qs |', Object.keys(RESULTS16).length, 'types |',
+  'Q scoring sample — Q1A:', JSON.stringify(Q[0].opts[0].s), 'Q18C:', JSON.stringify(Q[17].opts[2].s));
+console.log('[老鼠PRO v3] RESULTS16 keys:', Object.keys(RESULTS16).join(', '));
+
 const GRID = ['HM','SQ','CP','CK','MR','CN','GP','NT','HM','SQ','CK','GP'];
+const ROT  = [-6, 4, -3, 7, -8, 5, -2, 6, 3, -7, 4, -5];
+
+// mascot per question group (indices 0-3, 4-7, 8-15)
+const MASCOTS = ['HM','SQ','CN'];
 
 // ═══════════════════════════════════════════════════════
 // STATE
 // ═══════════════════════════════════════════════════════
 let lang = localStorage.getItem('lpr_lang') || 'zh';
 let curQ = 0;
-let ans = new Array(12).fill(-1);
+let ans = new Array(18).fill(-1);
+let secretAns = -1;
+let secretMode = false;
 let resultKey = null;
+let resultKeyFull = null;
+let secondaryKey = null;
+let secondaryKeyFull = null;
+let quizCompleted = false;
+let axisScores = {S:0,D:0,A:0,H:0};
+let axisPCI = {S:0,D:0,A:0,H:0};
 
 // ═══════════════════════════════════════════════════════
 // UTILS
@@ -719,7 +975,7 @@ function t(o){ return o[lang] || o.zh; }
 
 function fmtDate(){
   const d = new Date();
-  return lang === 'zh'
+  return lang==='zh'
     ? `${d.getMonth()+1}月${d.getDate()}日`
     : d.toLocaleDateString('en-US',{month:'short',day:'numeric'});
 }
@@ -728,7 +984,7 @@ function showToast(msg){
   const el = document.getElementById('toast');
   el.textContent = msg;
   el.classList.add('show');
-  setTimeout(()=>el.classList.remove('show'), 2300);
+  setTimeout(()=>el.classList.remove('show'), 2400);
 }
 
 function showScreen(id){
@@ -745,7 +1001,7 @@ function toggleLang(){
   localStorage.setItem('lpr_lang', lang);
   syncLangUI();
   const cur = document.querySelector('.screen.active');
-  if(cur.id==='s-start')    renderStart();
+  if(cur.id==='s-start')         renderStart();
   else if(cur.id==='s-question') renderQ();
   else if(cur.id==='s-result')   renderResult();
 }
@@ -760,21 +1016,112 @@ function syncLangUI(){
 // ═══════════════════════════════════════════════════════
 // SCORING
 // ═══════════════════════════════════════════════════════
-function computeResult(){
-  const sc = {HM:0,SQ:0,CP:0,CK:0,MR:0,CN:0,GP:0,NT:0};
-  Q.forEach((q,i)=>{
-    if(ans[i]>=0) q.opts[ans[i]].s.forEach(([k,v])=>sc[k]+=v);
-  });
-  const mx = Math.max(...KEYS.map(k=>sc[k]));
-  const tied = KEYS.filter(k=>sc[k]===mx);
-  if(tied.length===1) return tied[0];
+function lookupRodent(social, deliberate, anxious){
+  if( social && !deliberate &&  anxious) return 'CK';
+  if( social && !deliberate && !anxious) return 'SQ';
+  if( social &&  deliberate &&  anxious) return 'GP';
+  if( social &&  deliberate && !anxious) return 'CP';
+  if(!social && !deliberate &&  anxious) return 'HM';
+  if(!social && !deliberate && !anxious) return 'NT';
+  if(!social &&  deliberate &&  anxious) return 'CN';
+  if(!social &&  deliberate && !anxious) return 'MR';
+}
 
-  // Q12 tiebreak
-  const q12sc = {HM:0,SQ:0,CP:0,CK:0,MR:0,CN:0,GP:0,NT:0};
-  if(ans[11]>=0) Q[11].opts[ans[11]].s.forEach(([k,v])=>q12sc[k]+=v);
-  const mx12 = Math.max(...tied.map(k=>q12sc[k]));
-  const tied12 = tied.filter(k=>q12sc[k]===mx12);
-  return tied12[0]; // KEYS order = array-order tiebreak
+function computeMaxScores(){
+  const axes = ['S','D','A','H'];
+  const maxP = {S:0,D:0,A:0,H:0};
+  const maxN = {S:0,D:0,A:0,H:0};
+  const questions = [...Q];
+  if(ans[4]===1) questions.push(Q_SECRET);
+  questions.forEach(q=>{
+    axes.forEach(axis=>{
+      let best=0, worst=0;
+      q.opts.forEach(opt=>{
+        let sum=0;
+        opt.s.forEach(([a,v])=>{ if(a===axis) sum+=v; });
+        if(sum>best) best=sum;
+        if(sum<worst) worst=sum;
+      });
+      maxP[axis]+=best;
+      maxN[axis]+=Math.abs(worst);
+    });
+  });
+  return {
+    S:Math.max(maxP.S, maxN.S),
+    D:Math.max(maxP.D, maxN.D),
+    A:Math.max(maxP.A, maxN.A),
+    H:Math.max(maxP.H, maxN.H)
+  };
+}
+
+function computeResult(){
+  let S=0, D=0, A=0, H=0;
+
+  Q.forEach((q,i)=>{
+    if(ans[i]>=0){
+      q.opts[ans[i]].s.forEach(([axis,val])=>{
+        if(axis==='S') S+=val;
+        else if(axis==='D') D+=val;
+        else if(axis==='A') A+=val;
+        else if(axis==='H') H+=val;
+      });
+    }
+  });
+
+  if(ans[4]===1 && secretAns>=0){
+    Q_SECRET.opts[secretAns].s.forEach(([axis,val])=>{
+      if(axis==='S') S+=val;
+      else if(axis==='D') D+=val;
+      else if(axis==='A') A+=val;
+      else if(axis==='H') H+=val;
+    });
+  }
+
+  // Tiebreakers — axis-specific questions push the axis when it lands on 0
+  // S: QB answer (ans[17]): A→S+, B/C→S−
+  if(S===0){ S = ans[17]===0 ? 1 : -1; }
+  // D: Q2 answer (ans[1]): C→D+, A→D−
+  if(D===0){ D = ans[1]===2 ? 1 : (ans[1]===0 ? -1 : -1); }
+  // A: Q11 answer (ans[10]): C→A+, A→A−
+  if(A===0){ A = ans[10]===2 ? 1 : -1; }
+  // H: Q15 answer (ans[14]): A→H+, B/C→H−
+  if(H===0){ H = ans[14]===0 ? 1 : -1; }
+
+  axisScores = {S,D,A,H};
+
+  const mx = computeMaxScores();
+  axisPCI = {
+    S: mx.S>0 ? Math.abs(S)/mx.S : 0,
+    D: mx.D>0 ? Math.abs(D)/mx.D : 0,
+    A: mx.A>0 ? Math.abs(A)/mx.A : 0,
+    H: mx.H>0 ? Math.abs(H)/mx.H : 0
+  };
+
+  const social     = S>=0;
+  const deliberate = D>=0;
+  const anxious    = A>=0;
+  const generous   = H>=0;
+  const primary = lookupRodent(social, deliberate, anxious);
+  resultKeyFull = primary + (generous ? '_H' : '_N');
+
+  // Secondary: flip lowest-PCI axis if PCI < 30%
+  const axes = ['S','D','A','H'];
+  const minAxis = axes.reduce((a,b)=> axisPCI[a]<axisPCI[b] ? a : b);
+  if(axisPCI[minAxis] < 0.30){
+    const fs = minAxis==='S' ? !social : social;
+    const fd = minAxis==='D' ? !deliberate : deliberate;
+    const fa = minAxis==='A' ? !anxious : anxious;
+    const fg = minAxis==='H' ? !generous : generous;
+    const sec = lookupRodent(fs, fd, fa);
+    const secFull = sec + (fg ? '_H' : '_N');
+    secondaryKey = secFull !== resultKeyFull ? sec : null;
+    secondaryKeyFull = secFull !== resultKeyFull ? secFull : null;
+  } else {
+    secondaryKey = null;
+    secondaryKeyFull = null;
+  }
+
+  return primary;
 }
 
 // ═══════════════════════════════════════════════════════
@@ -789,12 +1136,24 @@ function renderStart(){
     lang==='zh' ? '▶  开始测试' : '▶  Start Test';
 
   document.getElementById('start-grid').innerHTML =
-    GRID.map(k=>`<div class="rodent-grid-item"><img src="${R[k].img}" alt="${t(R[k].name)}"></div>`).join('');
+    GRID.map((k,i)=>`
+      <div class="rodent-grid-item" style="transform:rotate(${ROT[i]}deg) scale(0.93)">
+        <img src="${R[k].img}" alt="${t(R[k].name)}">
+      </div>`).join('');
 }
 
 function startQuiz(){
-  curQ = 0;
-  ans = new Array(12).fill(-1);
+  curQ=0;
+  ans=new Array(18).fill(-1);
+  secretAns=-1;
+  secretMode=false;
+  resultKey=null;
+  resultKeyFull=null;
+  secondaryKey=null;
+  secondaryKeyFull=null;
+  quizCompleted=false;
+  axisScores={S:0,D:0,A:0,H:0};
+  axisPCI={S:0,D:0,A:0,H:0};
   showScreen('question');
   renderQ();
 }
@@ -803,22 +1162,25 @@ function startQuiz(){
 // QUESTION
 // ═══════════════════════════════════════════════════════
 function renderQ(){
-  const q = Q[curQ];
-  const total = Q.length;
+  if(secretMode){ renderSecretQ(); return; }
+
+  const q   = Q[curQ];
   const sel = ans[curQ];
+  const total = 18;
   const isLast = curQ===total-1;
 
   document.getElementById('q-ctr').textContent = `${curQ+1} / ${total}`;
-  document.getElementById('q-bar').style.width = (curQ/total*100)+'%';
+  document.getElementById('q-bar').style.width = ((curQ+1)/total*100)+'%';
 
-  const m = R[q.mascot];
+  const group = curQ<4 ? 0 : curQ<8 ? 1 : 2;
+  const mascot = R[MASCOTS[group]];
   const mi = document.getElementById('q-mascot');
-  mi.src = m.img; mi.alt = t(m.name);
+  mi.src = mascot.img; mi.alt = t(mascot.name);
 
   document.getElementById('q-hint').textContent = t(q.hint);
   document.getElementById('q-text').textContent  = t(q.text);
 
-  const labels = ['A','B','C'];
+  const labels = ['A','B','C','D'];
   document.getElementById('q-opts').innerHTML = q.opts.map((o,i)=>`
     <div class="q-opt${sel===i?' sel':''}" onclick="selectOpt(${i})">
       <div class="q-opt-letter">${labels[i]}</div>
@@ -832,26 +1194,84 @@ function renderQ(){
   btn.className = 'q-btn '+(sel>=0?'on':'off');
 }
 
+function renderSecretQ(){
+  const q   = Q_SECRET;
+  const sel = secretAns;
+
+  // Keep counter and bar at Q5 position — no visible jump
+  document.getElementById('q-ctr').textContent = '5 / 18';
+  document.getElementById('q-bar').style.width = (5/18*100)+'%';
+
+  // Same mascot group as Q5 (group 1 = indices 4-7)
+  const mascot = R[MASCOTS[1]];
+  const mi = document.getElementById('q-mascot');
+  mi.src = mascot.img; mi.alt = t(mascot.name);
+
+  document.getElementById('q-hint').textContent = t(q.hint);
+  document.getElementById('q-text').textContent  = t(q.text);
+
+  document.getElementById('q-opts').innerHTML = q.opts.map((o,i)=>`
+    <div class="q-opt${sel===i?' sel':''}" onclick="selectSecretOpt(${i})">
+      <div class="q-opt-letter">${['A','B','C'][i]}</div>
+      <div class="q-opt-text">${t(o.t)}</div>
+    </div>`).join('');
+
+  const btn = document.getElementById('q-btn');
+  btn.textContent = lang==='zh' ? '继续 →' : 'Continue →';
+  btn.className = 'q-btn '+(sel>=0?'on':'off');
+}
+
 function selectOpt(i){
-  ans[curQ] = i;
+  ans[curQ]=i;
   renderQ();
 }
 
+function selectSecretOpt(i){
+  secretAns=i;
+  renderSecretQ();
+}
+
 function nextQ(){
+  if(secretMode){
+    if(secretAns<0) return;
+    secretMode=false;
+    curQ=5; // resume at Q6 (index 5)
+    document.querySelector('.q-body').scrollTop=0;
+    renderQ();
+    return;
+  }
+
   if(ans[curQ]<0) return;
-  if(curQ<Q.length-1){
+
+  // Q5 (index 4) answered B → insert secret branch before Q6
+  if(curQ===4 && ans[4]===1){
+    secretMode=true;
+    document.querySelector('.q-body').scrollTop=0;
+    renderQ();
+    return;
+  }
+
+  if(curQ<17){
     curQ++;
-    document.querySelector('.q-body').scrollTop = 0;
+    document.querySelector('.q-body').scrollTop=0;
     renderQ();
   } else {
-    resultKey = computeResult();
-    location.hash = '#result='+resultKey;
+    quizCompleted=true;
+    resultKey=computeResult();
+    location.hash='#result='+(resultKeyFull||resultKey);
     showScreen('result');
     renderResult();
   }
 }
 
 function goBack(){
+  if(secretMode){
+    secretMode=false;
+    secretAns=-1;
+    document.querySelector('.q-body').scrollTop=0;
+    renderQ();
+    return;
+  }
   if(curQ>0){
     curQ--;
     renderQ();
@@ -864,9 +1284,17 @@ function goBack(){
 // ═══════════════════════════════════════════════════════
 // RESULT
 // ═══════════════════════════════════════════════════════
+function pciLabel(v){
+  if(v<0.30) return lang==='zh' ? '居中' : 'Neutral';
+  if(v<0.60) return lang==='zh' ? '较明确' : 'Somewhat';
+  if(v<0.86) return lang==='zh' ? '明确' : 'Clear';
+  return lang==='zh' ? '非常明确' : 'Very Clear';
+}
+
 function renderResult(){
   const r = R[resultKey];
   if(!r) return;
+  const rf = RESULTS16[resultKeyFull] || null;
 
   document.getElementById('r-hd-title').textContent = lang==='zh' ? '老鼠PRO 结果' : '老鼠PRO Results';
   document.getElementById('r-hd-date').textContent  = fmtDate();
@@ -875,14 +1303,62 @@ function renderResult(){
   img.src=r.img; img.alt=t(r.name);
 
   document.getElementById('r-label').textContent    = lang==='zh' ? '你的鼠格是' : 'Your rodent type is';
-  document.getElementById('r-name').textContent     = t(r.name);
-  document.getElementById('r-tl').textContent       = t(r.tl);
+  document.getElementById('r-name').textContent     = rf ? t(rf.name) : t(r.name);
+  document.getElementById('r-tl').textContent       = t(r.name);
   document.getElementById('r-qt').textContent       = t(r.qt);
   document.getElementById('r-tags-lbl').textContent = lang==='zh' ? '性格标签' : 'Personality Tags';
-  document.getElementById('r-tags').innerHTML       = r.tags.map(tg=>`<span class="r-tag">${t(tg)}</span>`).join('');
-  document.getElementById('r-desc').textContent     = t(r.desc);
+  document.getElementById('r-tags').innerHTML       = (rf ? rf.tags : r.tags).map(tg=>`<span class="r-tag">${t(tg)}</span>`).join('');
+  document.getElementById('r-desc').textContent     = rf ? t(rf.desc) : t(r.desc);
   document.getElementById('r-share').textContent    = lang==='zh' ? '分享给朋友' : 'Share with Friends';
   document.getElementById('r-retry').textContent    = lang==='zh' ? '再测一次' : 'Try Again';
+
+  // PCI + secondary only when quiz was completed in-session
+  const pciSec = document.getElementById('r-pci-section');
+  const secSec = document.getElementById('r-secondary');
+
+  if(quizCompleted){
+    pciSec.style.display = 'block';
+    document.getElementById('r-pci-label').textContent = lang==='zh' ? '你的鼠格明确度' : 'Personality Clarity';
+
+    const axisNames = {
+      S:{zh:'群居↔独处',en:'Social vs Solo'},
+      D:{zh:'谨慎↔冲动',en:'Careful vs Impulsive'},
+      A:{zh:'焦虑↔淡定',en:'Anxious vs Chill'},
+      H:{zh:'慷慨↔囤积',en:'Generous vs Hoarder'}
+    };
+    document.getElementById('r-pci').innerHTML = ['S','D','A','H'].map(axis=>`
+      <div class="pci-row">
+        <div class="pci-axis-name">${lang==='zh' ? axisNames[axis].zh : axisNames[axis].en}</div>
+        <div class="pci-bar-wrap">
+          <div class="pci-bar-fill" style="width:0%" data-target="${Math.round(axisPCI[axis]*100)}"></div>
+        </div>
+        <div class="pci-clarity">${pciLabel(axisPCI[axis])}</div>
+      </div>`).join('');
+
+    // animate bars after paint
+    requestAnimationFrame(()=>{
+      requestAnimationFrame(()=>{
+        document.querySelectorAll('.pci-bar-fill').forEach(el=>{
+          el.style.width = el.dataset.target + '%';
+        });
+      });
+    });
+
+    if(secondaryKey){
+      secSec.style.display = 'block';
+      const r2 = R[secondaryKey];
+      const rf2 = RESULTS16[secondaryKeyFull] || null;
+      document.getElementById('r-sec-label').textContent = lang==='zh' ? '你也有点像…' : 'You also resemble…';
+      document.getElementById('r-sec-img').src = r2.img;
+      document.getElementById('r-sec-name').textContent = rf2 ? t(rf2.name) : t(r2.name);
+      document.getElementById('r-sec-tl').textContent   = t(r2.name);
+    } else {
+      secSec.style.display = 'none';
+    }
+  } else {
+    pciSec.style.display = 'none';
+    secSec.style.display = 'none';
+  }
 
   const wh = document.getElementById('r-wx-hint');
   if(/MicroMessenger/i.test(navigator.userAgent)){
@@ -898,30 +1374,30 @@ function renderResult(){
 // ═══════════════════════════════════════════════════════
 function shareResult(){
   const r = R[resultKey];
-  const url = location.href.split('#')[0]+'#result='+resultKey;
-  const title = lang==='zh'
-    ? `我的鼠格是：${t(r.name)}（${t(r.tl)}）`
-    : `My rodent type: ${t(r.name)} (${t(r.tl)})`;
-  const text = lang==='zh' ? '12道题测出你的鼠格 👉' : 'Find out your rodent type 👉';
+  const rf = RESULTS16[resultKeyFull];
+  const url = location.href.split('#')[0]+'#result='+(resultKeyFull||resultKey);
+  const shareText = lang==='zh'
+    ? (rf ? `我的鼠格是「${t(rf.name)}」——${t(rf.tags[0])}. 现在你变成一只鼠 👉 ${url}` : `我的鼠格是${t(r.name)}——${t(r.tl)}. 现在你变成一只鼠 👉 ${url}`)
+    : (rf ? `My rodent type: "${t(rf.name)}" — ${t(rf.tags[0])}. Find yours 👉 ${url}` : `My rodent type: ${t(r.name)} — ${t(r.tl)}. Find yours 👉 ${url}`);
 
-  if(navigator.share){
-    navigator.share({title, url, text}).catch(()=>copyURL(url));
+  if(navigator.share && !(/MicroMessenger/i.test(navigator.userAgent))){
+    navigator.share({title:rf ? t(rf.name) : t(r.name), text:shareText, url}).catch(()=>copyText(shareText));
   } else {
-    copyURL(url);
+    copyText(shareText);
   }
 }
 
-function copyURL(url){
-  const msg = lang==='zh' ? '链接已复制！发给朋友吧 🐾' : 'Link copied! Share with friends 🐾';
+function copyText(text){
+  const msg = lang==='zh' ? '已复制，发给朋友吧 🐾' : 'Copied! Share with friends 🐾';
   if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(url).then(()=>showToast(msg)).catch(()=>fbCopy(url,msg));
+    navigator.clipboard.writeText(text).then(()=>showToast(msg)).catch(()=>fbCopy(text,msg));
   } else {
-    fbCopy(url, msg);
+    fbCopy(text,msg);
   }
 }
 
-function fbCopy(text, msg){
-  const ta = document.createElement('textarea');
+function fbCopy(text,msg){
+  const ta=document.createElement('textarea');
   ta.value=text; ta.style.cssText='position:fixed;opacity:0;top:0;left:0;';
   document.body.appendChild(ta); ta.focus(); ta.select();
   try{ document.execCommand('copy'); showToast(msg); }
@@ -930,7 +1406,12 @@ function fbCopy(text, msg){
 }
 
 function resetQuiz(){
-  curQ=0; ans=new Array(12).fill(-1); resultKey=null;
+  curQ=0; ans=new Array(18).fill(-1);
+  secretAns=-1; secretMode=false;
+  resultKey=null; resultKeyFull=null;
+  secondaryKey=null; secondaryKeyFull=null;
+  quizCompleted=false;
+  axisScores={S:0,D:0,A:0,H:0}; axisPCI={S:0,D:0,A:0,H:0};
   location.hash='';
   showScreen('start');
   renderStart();
@@ -944,11 +1425,16 @@ function init(){
   showScreen('start');
   renderStart();
 
-  const m = location.hash.match(/^#result=([A-Z]+)$/);
-  if(m && R[m[1]]){
-    resultKey=m[1];
-    showScreen('result');
-    renderResult();
+  const m = location.hash.match(/^#result=([A-Z]+(?:_[HN])?)$/);
+  if(m){
+    const full = m[1];
+    const base = full.includes('_') ? full.split('_')[0] : full;
+    if(R[base]){
+      resultKey = base;
+      resultKeyFull = RESULTS16[full] ? full : null;
+      showScreen('result');
+      renderResult();
+    }
   }
 }
 
